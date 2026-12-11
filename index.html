@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Authentication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h2>Create an Account</h2>
+        <p>Sign up to get started</p>
+      </div>
+
+      <form id="auth-form" class="auth-form">
+        <div class="form-group" id="group-email">
+          <label for="email">Email</label>
+          <div class="input-wrapper">
+            <input type="text" id="email" name="email" placeholder="you@example.com" autocomplete="off">
+            <span class="status-icon"></span>
+          </div>
+          <span class="helper-text" id="helper-email"></span>
+        </div>
+        <div class="form-group" id="group-password">
+          <label for="password">Password</label>
+          <div class="input-wrapper">
+            <input type="password" id="password" name="password" placeholder="Enter a strong password">
+            <span class="status-icon"></span>
+          </div>
+          <span class="helper-text" id="helper-password"></span>
+          <div class="strength-meter">
+            <div class="strength-bar" id="strength-bar"></div>
+          </div>
+          <span class="strength-label" id="strength-label"></span>
+        </div>
+        <div class="form-group" id="group-confirm">
+          <label for="confirm-password">Confirm Password</label>
+          <div class="input-wrapper">
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password">
+            <span class="status-icon"></span>
+          </div>
+          <span class="helper-text" id="helper-confirm"></span>
+        </div>
+        <button type="submit" id="submit-btn" disabled>
+          <span class="btn-text">Sign Up</span>
+          <span class="spinner"></span>
+        </button>
+        <div class="success-message" id="success-message">
+          <svg viewBox="0 0 24 24" class="success-icon">
+            <path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+          </svg>
+          <p>Account created successfully!</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
